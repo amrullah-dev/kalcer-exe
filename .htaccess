@@ -1,0 +1,11 @@
+Options -Indexes
+
+# Block direct access to secrets and internals
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(src|partials|database|tools|komik|CONTOH\ DESAIN|CONTOH\ KOMIK)(/|$) - [R=404,L]
+</IfModule>
