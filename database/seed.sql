@@ -13,16 +13,15 @@ INSERT INTO comic_features (comic_id, position, title, body) VALUES
 (1, 4, 'UPDATE RUTIN TIAP MINGGU', 'Format vertikal ringan yang nyaman dibaca langsung lewat smartphone.');
 
 INSERT INTO chapters (id, comic_id, number, title, summary, published_at) VALUES
-(1, 1, 2, 'DEPLOY HARI JUMAT', 'Niat hati pulang cepat buat nongkrong sore, eh server staging malah ngambek pas jam lima tepat.', '2026-11-27 17:00:00'),
-(2, 1, 3, 'AMERICANO & ERROR 500', 'Begadang di coffeeshop demi ngejar hotfix darurat sambil ditemani es americano gelas kedua.', '2026-12-04 17:00:00'),
-(3, 1, 4, 'OUTFIT SKENA KE KANTOR', 'Ketika celana kargo dan beanie jadi andalan presentasi sprint review di depan klien korporat.', '2026-12-11 17:00:00'),
-(4, 1, 1, 'BUKAN PROGRAMMER KAKU', 'Kenalan sama Yuka: full-stack developer yang bukti kalau ngoding nggak harus kaku, kodenya rapi, gayanya tetap kalcer.', '2026-11-20 17:00:00'),
-(5, 1, 5, 'REVISI KLIEN DI MALAM MINGGU', 'Sabtu malam santai berubah saat klien minta revisi kecil buat Senin pagi. Untung arsitektur kodenya modular: beres dalam 30 menit, nongkrong tetap lanjut.', '2026-12-18 17:00:00'),
-(6, 1, 6, 'PIXEL-PERFECT & SALTING.EXE', 'Yuka lagi santai ngoding di kafe saat Jesica, UI/UX designer paling pixel-perfect, numpang meja. CPU otak Yuka langsung 100% usage, dan integrasi logika vs perasaan pun dimulai.', '2026-12-25 17:00:00'),
-(7, 1, 7, 'LIVE DEMO BUG & MODE SERIUS', 'Dalam perjalanan ke toko buku, notifikasi merah masuk: endpoint demo nyangkut. Yuka mode serius, bug beres cepat, dan jalan bareng Jesica tetap lanjut.', '2027-01-01 17:00:00'),
-(8, 1, 8, 'PRESENTASI DI DEPAN GEBETAN.EXE', 'Presentasi progres aplikasi biasanya santai buat Yuka, sampai Jesica ikut duduk di ruang review. RAM otak drop ke 2%, tapi demo tetap lolos tanpa catatan besar.', '2027-01-08 17:00:00'),
-(9, 1, 9, 'LUNCH BREAK & RIVAL.EXE', 'Makan siang bareng Jesica terasa seperti reward terbaik, sampai Dion, rekan kerja yang akrab banget, ikut gabung di meja. Malamnya Yuka malah overthinking.', '2027-01-15 17:00:00');
-
+(1, 1, 2, 'DEPLOY HARI JUMAT', 'Niat hati pulang cepat buat nongkrong sore, eh server staging malah ngambek pas jam lima tepat.', '2026-10-28 17:00:00'),
+(2, 1, 3, 'AMERICANO & ERROR 500', 'Begadang di coffeeshop demi ngejar hotfix darurat sambil ditemani es americano gelas kedua.', '2026-11-04 17:00:00'),
+(3, 1, 4, 'OUTFIT SKENA KE KANTOR', 'Ketika celana kargo dan beanie jadi andalan presentasi sprint review di depan klien korporat.', '2026-11-11 17:00:00'),
+(4, 1, 1, 'BUKAN PROGRAMMER KAKU', 'Kenalan sama Yuka: full-stack developer yang bukti kalau ngoding nggak harus kaku, kodenya rapi, gayanya tetap kalcer.', '2026-10-21 17:00:00'),
+(5, 1, 5, 'REVISI KLIEN DI MALAM MINGGU', 'Sabtu malam santai berubah saat klien minta revisi kecil buat Senin pagi. Untung arsitektur kodenya modular: beres dalam 30 menit, nongkrong tetap lanjut.', '2026-11-18 17:00:00'),
+(6, 1, 6, 'PIXEL-PERFECT & SALTING.EXE', 'Yuka lagi santai ngoding di kafe saat Jesica, UI/UX designer paling pixel-perfect, numpang meja. CPU otak Yuka langsung 100% usage, dan integrasi logika vs perasaan pun dimulai.', '2026-11-25 17:00:00'),
+(7, 1, 7, 'LIVE DEMO BUG & MODE SERIUS', 'Dalam perjalanan ke toko buku, notifikasi merah masuk: endpoint demo nyangkut. Yuka mode serius, bug beres cepat, dan jalan bareng Jesica tetap lanjut.', '2026-12-02 17:00:00'),
+(8, 1, 8, 'PRESENTASI DI DEPAN GEBETAN.EXE', 'Presentasi progres aplikasi biasanya santai buat Yuka, sampai Jesica ikut duduk di ruang review. RAM otak drop ke 2%, tapi demo tetap lolos tanpa catatan besar.', '2026-12-09 17:00:00'),
+(9, 1, 9, 'LUNCH BREAK & RIVAL.EXE', 'Makan siang bareng Jesica terasa seperti reward terbaik, sampai Dion, rekan kerja yang akrab banget, ikut gabung di meja. Malamnya Yuka malah overthinking.', '2026-12-16 17:00:00');
 -- Ep 02 pages: CONTOH KOMIK/1-3.jpeg converted to WebP.
 -- Ep 03: komik/episode-03 pages (header cropped, WebP).
 -- Ep 04: komik/episode-04 pages (header cropped, WebP).
