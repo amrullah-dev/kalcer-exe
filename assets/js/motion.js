@@ -54,15 +54,9 @@
   });
 
   if ('IntersectionObserver' in window && targets.length) {
+    // Toggle on every enter/leave so the animation replays when scrolling up or down.
     const io = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        const el = entry.target;
-        io.unobserve(el);
-        el.classList.add('is-in');
-        // Drop the helper classes afterwards so hover transforms work normally.
-        window.setTimeout(() => el.classList.remove("reveal", "is-in"), 1800);
-      });
+      entries.forEach((entry) => entry.target.classList.toggle('is-in', entry.isIntersecting));
     }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
     targets.forEach((el) => io.observe(el));
   } else {
