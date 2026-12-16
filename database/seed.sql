@@ -19,7 +19,8 @@ INSERT INTO chapters (id, comic_id, number, title, summary, published_at) VALUES
 (4, 1, 1, 'BUKAN PROGRAMMER KAKU', 'Kenalan sama Yuka: full-stack developer yang bukti kalau ngoding nggak harus kaku, kodenya rapi, gayanya tetap kalcer.', '2026-11-20 17:00:00'),
 (5, 1, 5, 'REVISI KLIEN DI MALAM MINGGU', 'Sabtu malam santai berubah saat klien minta revisi kecil buat Senin pagi. Untung arsitektur kodenya modular: beres dalam 30 menit, nongkrong tetap lanjut.', '2026-12-18 17:00:00'),
 (6, 1, 6, 'PIXEL-PERFECT & SALTING.EXE', 'Yuka lagi santai ngoding di kafe saat Jesica, UI/UX designer paling pixel-perfect, numpang meja. CPU otak Yuka langsung 100% usage, dan integrasi logika vs perasaan pun dimulai.', '2026-12-25 17:00:00'),
-(7, 1, 7, 'LIVE DEMO BUG & MODE SERIUS', 'Dalam perjalanan ke toko buku, notifikasi merah masuk: endpoint demo nyangkut. Yuka mode serius, bug beres cepat, dan jalan bareng Jesica tetap lanjut.', '2027-01-01 17:00:00');
+(7, 1, 7, 'LIVE DEMO BUG & MODE SERIUS', 'Dalam perjalanan ke toko buku, notifikasi merah masuk: endpoint demo nyangkut. Yuka mode serius, bug beres cepat, dan jalan bareng Jesica tetap lanjut.', '2027-01-01 17:00:00'),
+(8, 1, 8, 'PRESENTASI DI DEPAN GEBETAN.EXE', 'Presentasi progres aplikasi biasanya santai buat Yuka, sampai Jesica ikut duduk di ruang review. RAM otak drop ke 2%, tapi demo tetap lolos tanpa catatan besar.', '2027-01-08 17:00:00');
 
 -- Ep 02 pages: CONTOH KOMIK/1-3.jpeg converted to WebP.
 -- Ep 03: komik/episode-03 pages (header cropped, WebP).
@@ -53,3 +54,9 @@ INSERT INTO chapter_pages (chapter_id, page_number, image_path) VALUES
 (7, 1, 'uploads/kalcer-exe/ep07-live-demo-bug-mode-serius/01.webp'),
 (7, 2, 'uploads/kalcer-exe/ep07-live-demo-bug-mode-serius/02.webp'),
 (7, 3, 'uploads/kalcer-exe/ep07-live-demo-bug-mode-serius/03.webp');
+
+-- Ep 08: komik/episode-08 pages (header cropped, WebP).
+INSERT INTO chapter_pages (chapter_id, page_number, image_path) VALUES
+(8, 1, 'uploads/kalcer-exe/ep08-presentasi-di-depan-gebetan-exe/01.webp'),
+(8, 2, 'uploads/kalcer-exe/ep08-presentasi-di-depan-gebetan-exe/02.webp'),
+(8, 3, 'uploads/kalcer-exe/ep08-presentasi-di-depan-gebetan-exe/03.webp');
