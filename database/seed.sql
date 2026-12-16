@@ -20,7 +20,8 @@ INSERT INTO chapters (id, comic_id, number, title, summary, published_at) VALUES
 (5, 1, 5, 'REVISI KLIEN DI MALAM MINGGU', 'Sabtu malam santai berubah saat klien minta revisi kecil buat Senin pagi. Untung arsitektur kodenya modular: beres dalam 30 menit, nongkrong tetap lanjut.', '2026-12-18 17:00:00'),
 (6, 1, 6, 'PIXEL-PERFECT & SALTING.EXE', 'Yuka lagi santai ngoding di kafe saat Jesica, UI/UX designer paling pixel-perfect, numpang meja. CPU otak Yuka langsung 100% usage, dan integrasi logika vs perasaan pun dimulai.', '2026-12-25 17:00:00'),
 (7, 1, 7, 'LIVE DEMO BUG & MODE SERIUS', 'Dalam perjalanan ke toko buku, notifikasi merah masuk: endpoint demo nyangkut. Yuka mode serius, bug beres cepat, dan jalan bareng Jesica tetap lanjut.', '2027-01-01 17:00:00'),
-(8, 1, 8, 'PRESENTASI DI DEPAN GEBETAN.EXE', 'Presentasi progres aplikasi biasanya santai buat Yuka, sampai Jesica ikut duduk di ruang review. RAM otak drop ke 2%, tapi demo tetap lolos tanpa catatan besar.', '2027-01-08 17:00:00');
+(8, 1, 8, 'PRESENTASI DI DEPAN GEBETAN.EXE', 'Presentasi progres aplikasi biasanya santai buat Yuka, sampai Jesica ikut duduk di ruang review. RAM otak drop ke 2%, tapi demo tetap lolos tanpa catatan besar.', '2027-01-08 17:00:00'),
+(9, 1, 9, 'LUNCH BREAK & RIVAL.EXE', 'Makan siang bareng Jesica terasa seperti reward terbaik, sampai Dion, rekan kerja yang akrab banget, ikut gabung di meja. Malamnya Yuka malah overthinking.', '2027-01-15 17:00:00');
 
 -- Ep 02 pages: CONTOH KOMIK/1-3.jpeg converted to WebP.
 -- Ep 03: komik/episode-03 pages (header cropped, WebP).
@@ -60,3 +61,9 @@ INSERT INTO chapter_pages (chapter_id, page_number, image_path) VALUES
 (8, 1, 'uploads/kalcer-exe/ep08-presentasi-di-depan-gebetan-exe/01.webp'),
 (8, 2, 'uploads/kalcer-exe/ep08-presentasi-di-depan-gebetan-exe/02.webp'),
 (8, 3, 'uploads/kalcer-exe/ep08-presentasi-di-depan-gebetan-exe/03.webp');
+
+-- Ep 09: komik/episode-09 pages (header cropped, WebP).
+INSERT INTO chapter_pages (chapter_id, page_number, image_path) VALUES
+(9, 1, 'uploads/kalcer-exe/ep09-lunch-break-rival-exe/01.webp'),
+(9, 2, 'uploads/kalcer-exe/ep09-lunch-break-rival-exe/02.webp'),
+(9, 3, 'uploads/kalcer-exe/ep09-lunch-break-rival-exe/03.webp');
