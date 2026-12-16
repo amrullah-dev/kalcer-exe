@@ -6,5 +6,6 @@
   </div>
 </footer>
 <script src="<?= e(asset('assets/js/app.js')) ?>" defer></script>
+<script src="<?= e(asset('assets/js/motion.js')) ?>" defer></script>
 </body>
 </html>

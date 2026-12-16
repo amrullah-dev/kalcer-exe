@@ -9,7 +9,7 @@ $headingTag ??= 'h1';
   <div class="container">
     <div class="hero">
       <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 1200 600" fill="none" preserveAspectRatio="xMidYMid slice">
+        <svg viewBox="0 0 1200 600" fill="none" preserveAspectRatio="xMidYMid slice" data-depth="-10">
           <path d="M-40 520 C 80 440, 180 440, 280 510 C 380 580, 480 560, 560 490 C 640 420, 760 440, 840 520" stroke="#F7F5F0" stroke-width="2.5"/>
           <path d="M-20 555 C 100 475, 200 475, 300 545 C 400 615, 500 595, 580 525 C 660 455, 780 475, 860 555" stroke="#F7F5F0" stroke-width="2"/>
           <path d="M40 485 C 120 425, 190 425, 250 475" stroke="#F7F5F0" stroke-width="2" stroke-linecap="round"/>
@@ -40,14 +40,14 @@ $headingTag ??= 'h1';
         </div>
 
         <div class="hero-visual" id="karakter">
-          <?php if (!empty($comic['hero_quote'])) { partial('bubble', ['text' => $comic['hero_quote']]); } ?>
+          <?php if (!empty($comic['hero_quote'])) { partial('bubble', ['text' => $comic['hero_quote'], 'depth' => 14]); } ?>
           <?php if (!empty($comic['cover_image'])): ?>
             <div class="hero-character">
               <img src="<?= e(url($comic['cover_image'])) ?>" alt="Ilustrasi karakter utama <?= e($comic['title']) ?>" fetchpriority="high">
             </div>
           <?php endif; ?>
           <?php if (!empty($comic['kana_accent'])): ?>
-            <div class="kana" aria-hidden="true"><?= e($comic['kana_accent']) ?></div>
+            <div class="kana" aria-hidden="true" data-depth="-18"><?= e($comic['kana_accent']) ?></div>
           <?php endif; ?>
         </div>
       </div>
