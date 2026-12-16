@@ -6,11 +6,12 @@ $fullTitle = isset($pageTitle) && $pageTitle !== '' ? "{$pageTitle} — {$appNam
 $activeNav ??= '';
 $ctaUrl ??= url('baca.php', ['komik' => 'kalcer-exe', 'ch' => 1]);
 $ctaLabel ??= 'Baca Ep. 1 ↗';
+$komikUrl ??= url('komik.php', ['slug' => 'kalcer-exe']);
 $navItems = [
     'home'    => ['Beranda', url('')],
     'tentang' => ['Tentang', url('#tentang')],
     'chapter' => ['Chapter', url('#chapter')],
-    'komik'   => ['Komik', url('#komik')],
+    'komik'   => ['Komik', $komikUrl],
 ];
 ?>
 <!DOCTYPE html>

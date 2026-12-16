@@ -29,6 +29,7 @@ $label = chapter_label($number) . ' — ' . $chapter['title'];
 
 partial('header', [
     'pageTitle' => $label,
+    'komikUrl'  => url('komik.php', ['slug' => $comic['slug']]),
     'ctaUrl'    => url('komik.php', ['slug' => $comic['slug']]),
     'ctaLabel'  => 'Daftar Chapter ↗',
 ]);

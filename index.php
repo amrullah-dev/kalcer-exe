@@ -21,6 +21,7 @@ partial('header', [
     'activeNav' => 'home',
     'ctaUrl'    => $firstUrl,
     'ctaLabel'  => 'Baca Ep. 1 ↗',
+    'komikUrl'  => url('komik.php', ['slug' => $comic['slug']]),
 ]);
 partial('hero', ['comic' => $comic, 'ctaUrl' => $firstUrl, 'ctaLabel' => 'Mulai Baca Ep. 1']);
 ?>

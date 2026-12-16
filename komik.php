@@ -20,6 +20,8 @@ $firstUrl = url('baca.php', ['komik' => $comic['slug'], 'ch' => (int) ($chapters
 
 partial('header', [
     'pageTitle' => (string) $comic['title'],
+    'activeNav' => 'komik',
+    'komikUrl'  => url('komik.php', ['slug' => $comic['slug']]),
     'ctaUrl'    => $firstUrl,
     'ctaLabel'  => 'Baca Ep. 1 ↗',
 ]);
