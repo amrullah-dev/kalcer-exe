@@ -18,7 +18,8 @@ INSERT INTO chapters (id, comic_id, number, title, summary, published_at) VALUES
 (3, 1, 4, 'OUTFIT SKENA KE KANTOR', 'Ketika celana kargo dan beanie jadi andalan presentasi sprint review di depan klien korporat.', '2026-12-11 17:00:00'),
 (4, 1, 1, 'BUKAN PROGRAMMER KAKU', 'Kenalan sama Yuka: full-stack developer yang bukti kalau ngoding nggak harus kaku, kodenya rapi, gayanya tetap kalcer.', '2026-11-20 17:00:00'),
 (5, 1, 5, 'REVISI KLIEN DI MALAM MINGGU', 'Sabtu malam santai berubah saat klien minta revisi kecil buat Senin pagi. Untung arsitektur kodenya modular: beres dalam 30 menit, nongkrong tetap lanjut.', '2026-12-18 17:00:00'),
-(6, 1, 6, 'PIXEL-PERFECT & SALTING.EXE', 'Yuka lagi santai ngoding di kafe saat Jesica, UI/UX designer paling pixel-perfect, numpang meja. CPU otak Yuka langsung 100% usage, dan integrasi logika vs perasaan pun dimulai.', '2026-12-25 17:00:00');
+(6, 1, 6, 'PIXEL-PERFECT & SALTING.EXE', 'Yuka lagi santai ngoding di kafe saat Jesica, UI/UX designer paling pixel-perfect, numpang meja. CPU otak Yuka langsung 100% usage, dan integrasi logika vs perasaan pun dimulai.', '2026-12-25 17:00:00'),
+(7, 1, 7, 'LIVE DEMO BUG & MODE SERIUS', 'Dalam perjalanan ke toko buku, notifikasi merah masuk: endpoint demo nyangkut. Yuka mode serius, bug beres cepat, dan jalan bareng Jesica tetap lanjut.', '2027-01-01 17:00:00');
 
 -- Ep 02 pages: CONTOH KOMIK/1-3.jpeg converted to WebP.
 -- Ep 03: komik/episode-03 pages (header cropped, WebP).
@@ -46,3 +47,9 @@ INSERT INTO chapter_pages (chapter_id, page_number, image_path) VALUES
 (6, 1, 'uploads/kalcer-exe/ep06-pixel-perfect-salting-exe/01.webp'),
 (6, 2, 'uploads/kalcer-exe/ep06-pixel-perfect-salting-exe/02.webp'),
 (6, 3, 'uploads/kalcer-exe/ep06-pixel-perfect-salting-exe/03.webp');
+
+-- Ep 07: komik/episode-07 pages (header cropped, WebP).
+INSERT INTO chapter_pages (chapter_id, page_number, image_path) VALUES
+(7, 1, 'uploads/kalcer-exe/ep07-live-demo-bug-mode-serius/01.webp'),
+(7, 2, 'uploads/kalcer-exe/ep07-live-demo-bug-mode-serius/02.webp'),
+(7, 3, 'uploads/kalcer-exe/ep07-live-demo-bug-mode-serius/03.webp');
