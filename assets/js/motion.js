@@ -25,7 +25,9 @@
     img.addEventListener('error', done, { once: true });
   });
 
-  // ---------- Scroll reveal (skipped when the OS asks for reduced motion) ----------
+  // ---------- Scroll reveal: elements appear one by one while scrolling ----------
+  // With reduced motion the effect stays but is gentler (fade + a tiny rise).
+  if (reduceMotion) document.documentElement.classList.add('reveal-soft');
   const groups = [
     ['.hero-copy > *', 90],
     ['.hero-visual', 0],
@@ -33,15 +35,16 @@
     ['.cards-2x2 > .card', 90],
     ['.section-head', 0],
     ['.chapter-mascot', 0],
-    ['.chapter-column > *', 90],
+    ['.chapter-column > .btn', 0],
     ['.episode-list > *', 90],
     ['.comic-grid > *', 70],
     ['.reader-head', 0],
     ['.reader-nav', 0],
+    ['.site-footer .container > *', 80],
   ];
 
   const targets = [];
-  if (!reduceMotion) groups.forEach(([selector, step]) => {
+  groups.forEach(([selector, step]) => {
     document.querySelectorAll(selector).forEach((el, i) => {
       if (el.classList.contains('reveal')) return;
       el.classList.add('reveal');
@@ -58,7 +61,7 @@
         io.unobserve(el);
         el.classList.add('is-in');
         // Drop the helper classes afterwards so hover transforms work normally.
-        window.setTimeout(() => el.classList.remove('reveal', 'is-in'), 1100);
+        window.setTimeout(() => el.classList.remove("reveal", "is-in"), 1800);
       });
     }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
     targets.forEach((el) => io.observe(el));

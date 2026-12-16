@@ -391,7 +391,8 @@ main { flex: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+  *:not(.reveal), *:not(.reveal)::before, *:not(.reveal)::after { transition: none !important; }
+  html { scroll-behavior: auto !important; }
 }
 
 /* =========================================================
@@ -413,16 +414,17 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 .site-header.is-scrolled .nav { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28); }
 
 /* Scroll reveal: classes are added by JS, so no-JS visitors see everything */
-.reveal {
+/* .reveal.reveal outranks per-component transition rules such as .card / .episode */
+.reveal.reveal {
   opacity: 0;
-  transform: translate3d(0, 28px, 0);
+  transform: translate3d(0, 36px, 0);
   transition:
-    opacity 700ms cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--i, 0) * 90ms),
-    transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--i, 0) * 90ms);
+    opacity 800ms cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--i, 0) * 110ms),
+    transform 800ms cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--i, 0) * 110ms);
 }
-.reveal.is-in { opacity: 1; transform: none; }
-.hero-visual.reveal { transform: translate3d(0, 20px, 0) scale(0.96); }
-.hero-visual.reveal.is-in { transform: none; }
+.reveal.reveal.is-in { opacity: 1; transform: none; }
+.hero-visual.reveal.reveal { transform: translate3d(0, 20px, 0) scale(0.96); }
+.hero-visual.reveal.reveal.is-in { transform: none; }
 
 /* Hover polish */
 .card { transition: transform 280ms cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 280ms ease; }
@@ -449,5 +451,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
   html { scroll-behavior: auto; }
   .hero-character img, .chapter-mascot img { animation: none !important; }
   .hero-character img { transform: translate3d(0, 0, 40px); }
-  .reveal { opacity: 1; transform: none; }
 }
+/* Reduced motion keeps the reveal, just gentler */
+html.reveal-soft .reveal.reveal { transform: translate3d(0, 10px, 0); transition-duration: 600ms, 600ms; }
+html.reveal-soft .reveal.reveal.is-in { transform: none; }
+html.reveal-soft .hero-visual.reveal.reveal { transform: translate3d(0, 10px, 0); }
+html.reveal-soft .hero-visual.reveal.reveal.is-in { transform: none; }
