@@ -28,3 +28,24 @@
     });
   }
 })();
+
+// Mobile hamburger menu.
+(function () {
+  const nav = document.querySelector('.nav');
+  const btn = document.querySelector('[data-nav-toggle]');
+  if (!nav || !btn) return;
+  const set = (open) => {
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+  };
+  btn.addEventListener('click', () => set(!nav.classList.contains('is-open')));
+  nav.querySelectorAll('.nav-links a').forEach((a) => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) { set(false); btn.focus(); }
+  });
+  document.addEventListener('click', (e) => {
+    if (nav.classList.contains('is-open') && !nav.contains(e.target)) set(false);
+  });
+  window.matchMedia('(min-width: 768px)').addEventListener('change', (e) => { if (e.matches) set(false); });
+})();
