@@ -22,7 +22,7 @@ CREATE TABLE comics (
   status        ENUM('ongoing','completed','hiatus') NOT NULL DEFAULT 'ongoing',
   is_featured   TINYINT(1) NOT NULL DEFAULT 0,
   created_at    TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
-) ENGINE=InnoDB;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE comic_features (
   id        INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -32,7 +32,7 @@ CREATE TABLE comic_features (
   body      VARCHAR(255) NOT NULL,
   CONSTRAINT fk_features_comic FOREIGN KEY (comic_id) REFERENCES comics(id) ON DELETE CASCADE,
   UNIQUE KEY uq_feature_pos (comic_id, position)
-) ENGINE=InnoDB;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE chapters (
   id            INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -45,7 +45,7 @@ CREATE TABLE chapters (
   CONSTRAINT fk_chapters_comic FOREIGN KEY (comic_id) REFERENCES comics(id) ON DELETE CASCADE,
   UNIQUE KEY uq_chapter_number (comic_id, number),
   KEY idx_chapter_published (comic_id, is_published, number)
-) ENGINE=InnoDB;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE chapter_pages (
   id           INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -54,7 +54,7 @@ CREATE TABLE chapter_pages (
   image_path   VARCHAR(255) NOT NULL,
   CONSTRAINT fk_pages_chapter FOREIGN KEY (chapter_id) REFERENCES chapters(id) ON DELETE CASCADE,
   UNIQUE KEY uq_page_number (chapter_id, page_number)
-) ENGINE=InnoDB;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Admin panel ------------------------------------------------------------
 CREATE TABLE admins (
@@ -63,7 +63,7 @@ CREATE TABLE admins (
   password_hash  VARCHAR(255) NOT NULL,
   last_login_at  DATETIME NULL,
   created_at     TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
-) ENGINE=InnoDB;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Failed logins, used for throttling brute force attempts
 CREATE TABLE login_attempts (
@@ -72,4 +72,4 @@ CREATE TABLE login_attempts (
   username      VARCHAR(50) NOT NULL,
   attempted_at  DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   KEY idx_attempts_ip_time (ip_address, attempted_at)
-) ENGINE=InnoDB;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
