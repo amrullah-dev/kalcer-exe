@@ -2,6 +2,8 @@
 
 Website komik **"KALCER.EXE — Kisah Programmer Anti-Kaku"**: slice-of-life seorang programmer bernama Yuka dengan gaya streetwear skena. Dibangun dengan PHP + MySQL polos (tanpa framework), lengkap dengan halaman pembaca, panel admin, dan tooling pengolah gambar komik.
 
+**Lihat website: https://kalcer.gt.tc/**
+
 ![Beranda](docs/screenshots/beranda-lengkap.png)
 
 ## Fitur
@@ -19,6 +21,8 @@ Website komik **"KALCER.EXE — Kisah Programmer Anti-Kaku"**: slice-of-life seo
 - Upload gambar divalidasi (JPG/PNG/WebP, maks 10 MB).
 
 ## Tampilan
+
+Demo langsung: [kalcer.gt.tc](https://kalcer.gt.tc/)
 
 | Daftar chapter | Pembaca |
 |---|---|
